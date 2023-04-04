@@ -2,7 +2,7 @@
 A Circuit element in OpenDSS is...
 
 ## Creating a Circuit
-An example of Circuit creation using OpenDSS sintax
+An example of Circuit creation using OpenDSS syntax
 
 `New "Circuit.CE_AL2-01" basekv=13.8 pu=1.000 bus1="883709" r1=0.00000 x1=0.00010`
 
